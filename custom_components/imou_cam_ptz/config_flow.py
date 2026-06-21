@@ -1,4 +1,4 @@
-"""Xonfig flow for Imou PTZ."""
+"""Config flow for Imou PTZ."""
 
 import logging
 

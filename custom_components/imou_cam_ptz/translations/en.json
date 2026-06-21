@@ -6,15 +6,14 @@
         "data": {
           "api_url": "API Base URL",
           "app_id": "Imou App ID",
-          "app_secret": "Imou App Secret",
-          "enable_discover": "Discover registered devices"
+          "app_secret": "Imou App Secret"
         }
       },
       "discover": {
         "title": "Discovered Devices",
         "data": {
           "discovered_channel": "Select the channel to add:",
-          "device_name": "Rename as"
+          "channel_name": "Rename as"
         }
       }
     },

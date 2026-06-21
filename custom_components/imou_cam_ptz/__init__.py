@@ -91,7 +91,7 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry):
         await channel.async_initialize()
     except ImouException as exception:
         _LOGGER.error(exception.to_string())
-        raise ImouException() from exception
+        raise ConfigEntryNotReady(str(exception)) from exception
     # at this time, all sensors must be disabled (will be enabled individually by async_added_to_hass())
     for sensor_instance in channel.get_all_sensors():
         sensor_instance.set_enabled(False)
